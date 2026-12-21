@@ -16,6 +16,6 @@ alembic
 httpx
 pydantic
 pyyaml
-torch==2.15.0
+torch==2.16.0
 transformers
 huggingface_hub
